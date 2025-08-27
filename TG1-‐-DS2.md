@@ -18,15 +18,15 @@ O produto será um sistema de software, projetado para gerenciar o agendamento d
  * Consultórios médicos;
  * Sistema de saúde publico;
 
-## Usúarios:
+### Usúarios:
 * Pacientes ;
 * Atendentes;
 * Médicos; 
 
-## Demais envolvidos;
+###  Demais envolvidos;
 * Plano de saúde;
 
-## Principais critérios de qualidade para o produto:
+##   Principais critérios de qualidade para o produto:
 * Usabilidade: Interface simples, fácil de usar até para usuários sem experiência tecnológica.
 * Disponibilidade: Sistema acessível durante vinte e quatro horas, sete dias na semana.
 * Segurança: Proteção de dados médicos e pessoais dos pacientes (LGPD).
@@ -34,7 +34,7 @@ O produto será um sistema de software, projetado para gerenciar o agendamento d
 * Confiabilidade: Garantir que agendamentos não sejam perdidos ou duplicados.
 * Escalabilidade: Suporte a clínicas e especialidades conforme o sistema.
 
-## Priorização de requisitos
+##  Priorização de requisitos
 
 ### Funcionalidades essenciais
 * Cadastro e login de usuários (pacientes, médicos, atendentes, admin)
@@ -48,7 +48,7 @@ O produto será um sistema de software, projetado para gerenciar o agendamento d
 * Backup automático de dados críticos
 * Validação de dados médicos básicos (alergias, etc.)
 
-###Funcionalidades importantes
+### Funcionalidades importantes
 * Relatórios para gestores como de ocupação, não comparecimento e estatísticas
 * Fila de espera automatizada
 * Integração com agendas virtuais (exemplo via google)
@@ -56,19 +56,19 @@ O produto será um sistema de software, projetado para gerenciar o agendamento d
 * Sistema de avaliação pós-consulta (feedback dos pacientes)
 * Exportação de dados para auditoria/compliance
 
-###Funcionalidade desejaveis 
+### Funcionalidade desejaveis 
 * Aplicativo mobile para usuários finais (Android/iOS)
 * Teleconsulta integrada (chamada de vídeo)
 * Reconhecimento de voz para acessibilidade
 * Integração com convênios e planos de saúde
 * Notificação por push no celular
 
-###Funcionalidades que não serão implementadas
+### Funcionalidades que não serão implementadas
 * Prescrição médica digital integrada
 * Chat online com médicos
 * Integração com farmácias ou laboratórios externos
 
-##Segurança 
+## Segurança 
 A segurança do sistema deve garantir a proteção dos dados pessoais e sensíveis dos pacientes, de acordo com a LGPD. Para isso, as informações serão criptografadas tanto no banco de dados quanto durante a transmissão pela internet. O acesso ocorrerá por autenticação segura, com senhas fortes, autenticação em dois fatores para perfis críticos e controle de acesso por papéis, assegurando que cada usuário visualize apenas dados permitidos de acordo ao seu perfil. Além disso, é essencial manter registros de auditoria das ações realizadas, backups automáticos e medidas de alta disponibilidade, garantindo a confidencialidade, integridade e confiabilidade do sistema.
  
 
