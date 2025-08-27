@@ -78,4 +78,5 @@ O agendamento será oferecido com uma interface simples e intuitiva para qualque
 
 -------------------
 
-<img width="283" height="457" alt="image" src="https://github.com/user-attachments/assets/d99cfa11-1ac4-44e2-9db3-88bec7b7acfe" />
+<img width="360" height="568" alt="image" src="https://github.com/user-attachments/assets/82b57ecf-9cf1-46a8-a223-08f8aceade94" />
+
