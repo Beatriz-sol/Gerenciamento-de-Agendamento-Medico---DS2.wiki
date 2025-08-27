@@ -76,3 +76,6 @@ A segurança do sistema deve garantir a proteção dos dados pessoais e sensíve
 ## Usabilidade
 O agendamento será oferecido com uma interface simples e intuitiva para qualquer tipo de usuário, no primeiro acesso será oferecido um tutorial especializado para cada tipo de usuário, impedindo qualquer barreira tecnológica.
 
+-------------------
+
+<img width="283" height="457" alt="image" src="https://github.com/user-attachments/assets/d99cfa11-1ac4-44e2-9db3-88bec7b7acfe" />
