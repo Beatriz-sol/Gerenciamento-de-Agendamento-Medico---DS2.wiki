@@ -146,9 +146,13 @@ Este caso de uso permite que um paciente agende uma consulta de forma autônoma 
 
 ## Fluxo Principal:
 1- O paciente acessa a área de agendamentos.
+
 2- O sistema exibe opções de médicos, especialidades e horários disponíveis.
+
 3- O paciente seleciona o médico, a especialidade e um horário desejado.
+
 4- O paciente confirma a consulta.
+
 5- O sistema valida a disponibilidade, registra o agendamento e envia uma notificação de confirmação.
 
 ## Caso de Uso 2: Gerenciar Agenda
@@ -159,10 +163,15 @@ Este caso de uso permite que o atendente controle e organize a agenda de agendam
 O atendente deve estar autenticado e ter permissões adequadas.
 ## Fluxo Principal:
 1- O atendente acessa o sistema com suas credenciais.
+
 2- O sistema verifica as permissões do atendente.
+
 3- O atendente acessa o painel de gerenciamento da agenda.
+
 4- O atendente pode visualizar a agenda por dia, semana ou médico.
+
 5- Para um agendamento, ele pode reagendar, cancelar ou marcar a presença do paciente.
+
 6- O sistema atualiza a agenda e notifica as partes envolvidas, se aplicável.
 
 ## Caso de Uso 3: Visualizar Histórico do Paciente
@@ -174,10 +183,15 @@ O médico deve estar autenticado. O paciente deve ter histórico de consultas no
 
 ## Fluxo Principal:
 1- O médico acessa o sistema.
+
 2- O médico busca o paciente por nome ou código.
+
 3- O sistema exibe o perfil do paciente.
+
 4- O médico acessa o histórico de consultas do paciente, incluindo data, hora e motivo.
+
 5- O médico pode ver as informações de saúde básicas do paciente, como alergias e medicamentos.
+
 
 -------------------
 
