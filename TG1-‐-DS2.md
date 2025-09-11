@@ -1,38 +1,62 @@
 # Sistema de gerenciamento de consultas médicas
 
-## Concepção
+## 1-) Cenário de negócio / Concepção:
 
 ### Problema ou oportunidade percebida:
-O processo convencional de agendamento de consultas médicas, realizado principalmente por telefone, apresenta diversas dificuldades. Essa forma de agendamento pode gerar demora no atendimento, falhas na comunicação, falta de organização na agenda e grande número de pacientes que não aparecem na consulta, ou seja, ocasionando em prejuízos financeiros e desperdícios de horários. Diante disso, identificamos a oportunidade de desenvolver um sistema digital de gerenciamento de consultas médicas. Com ele, o paciente terá maior facilidade e autonomia para agendar suas consultas, enquanto os atendentes poderão organizar melhor os horários, aumentar a eficiência no processo e atender a um número maior de pacientes de forma estruturada.
+O processo convencional de agendamento de consultas médicas, realizado principalmente por telefone, apresenta diversas dificuldades: demora no atendimento, falhas na comunicação, desorganização na agenda e um alto índice de pacientes que não comparecem às consultas (gerando prejuízos financeiros e desperdício de horários). Diante disso, surge a oportunidade de desenvolver um sistema digital de gerenciamento de consultas médicas que permita maior autonomia para o paciente, eficiência para os atendentes e organização para os médicos, reduzindo falhas e otimizando o uso da agenda.
 
-## Razão ou justificativa para esta demanda:
-O sistema de gerenciamento de consultas médicas justifica-se pela necessidade de melhorar as limitações do agendamento convencional por telefone, que normalmente demora, falha, apresenta falta de organização e muita das vezes o paciente esquece a consulta por não receber um "lembrete". A solução digital oferece maior autonomia e praticidade ao paciente, permitindo que ele agende, receba lembretes perto da consulta, cancele ou remarque consultas de forma simples, enquanto os atendentes têm acesso a uma agenda mais organizada e eficiente. Além disso, a interface possibilita a comunicação direta entre sistema, atendente e médico, exibindo o status atualizado de cada agendamento sem a necessidade de constantes retornos aos pacientes, garantindo assim mais agilidade, transparência e efetividade no atendimento.
+### Razão ou justificativa para esta demanda:
+O sistema se justifica pela necessidade de facilitar as limitações do agendamento convencional, oferecendo:
 
-## Descrição do produto de software que será produzido:
-O produto será um sistema de software, projetado para gerenciar o agendamento de consultas médicas online. Ele permitirá que os pacientes realizem marcações, cancelamentos ou remarcações de forma simples e prática, enquanto os atendentes terão acesso a uma agenda organizada em tempo real. O sistema contará com recursos de notificação de status das consultas, relatórios personalizados e visualização clara da disponibilidade de horários. Além de otimizar a rotina dos atendentes, o software oferecerá maior autonomia e comodidade aos pacientes, promovendo eficiência, agilidade e transparência no processo de atendimento.
+* Agilidade: agendamento imediato sem depender de contato telefônico;
+* Organização: agenda integrada com médicos e atendentes em tempo real;
+* Redução de faltas: envio de lembretes automáticos aos pacientes;
+* Transparência: comunicação clara entre sistema, paciente, atendente e médico;
+* Praticidade: possibilidade de remarcar ou cancelar consultas de forma simples.
 
-## Identifique os clientes, usuários e demais envolvidos/impactados com o produto:
+### Descrição do produto de software que será produzido:
+Será desenvolvido um sistema para gerenciamento de consultas médicas online. Principais funcionalidades esperadas:
 
-## Clientes:
- * Hospitais;
- * Consultórios médicos;
+* Cadastro e autenticação de pacientes, médicos e atendentes;
+* Agendamento, cancelamento e remarcação de consultas;
+* Emissão de lembretes automáticos via e-mail/SMS/notificação/aplicativos de mensagem;
+* Visualização de disponibilidade de horários em tempo real;
+* Relatórios de atendimentos, consultas realizadas, cancelamentos e faltas;
+* Área administrativa para gerenciar especialidades, médicos e horários.
+
+### Clientes e Usuários envolvidos
+
+### Clientes:
+ * Hospitais, consultórios médicos e clinicas que contratam o software para assim gerenciar a agenda.
  * Sistema de saúde publico;
 
-### Usúarios:
-* Pacientes ;
-* Atendentes;
-* Médicos; 
+### Usuário direto:
+* Pacientes:
+  * Realizam agendamentos, cancelamentos ou remarcações de consultas.
+  * Consultam o histórico de atendimentos.
+
+* Atendentes:
+  * Gerenciam as agendas dos médicos e coordenam os horários de consultas.
+  * Confirmam, reagendam ou cancelam consultas.
+
+* Médicos:
+  * Acessam e gerenciam suas agendas pessoais.
+  * Consultam as consultas confirmadas e registram observações sobre os atendimentos.
 
 ###  Demais envolvidos;
-* Plano de saúde;
+* Plano de saúde: 
+  * Validam a cobertura do paciente para as consultas agendadas.
 
-##   Principais critérios de qualidade para o produto:
+### Principais critérios de qualidade para o produto:
 * Usabilidade: Interface simples, fácil de usar até para usuários sem experiência tecnológica.
-* Disponibilidade: Sistema acessível durante vinte e quatro horas, sete dias na semana.
+* Disponibilidade: Sistema acessível durante 24h, sete dias por semana.
 * Segurança: Proteção de dados médicos e pessoais dos pacientes (LGPD).
 * Desempenho: Resposta rápida para evitar atrasos.
 * Confiabilidade: Garantir que agendamentos não sejam perdidos ou duplicados.
 * Escalabilidade: Suporte a clínicas e especialidades conforme o sistema.
+
+
+==ok, corrigido
 
 ##  Priorização de requisitos
 
