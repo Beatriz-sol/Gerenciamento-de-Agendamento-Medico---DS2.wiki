@@ -56,7 +56,41 @@ Será desenvolvido um sistema para gerenciamento de consultas médicas online. P
 * Escalabilidade: Suporte a clínicas e especialidades conforme o sistema.
 
 
-==ok, corrigido
+==ok, corrigido primeira parte
+
+## 2-) Caso de uso resumido:
+------------------------------
+### Paciente
+
+* Agendar consulta → Paciente escolhe a especialidade e um horário disponível para marcar a consulta.
+* Remarcar consulta → Paciente altera a data ou horário de uma consulta já agendada, escolhendo uma nova opção disponível.
+* Cancelar consulta → Paciente cancela a consulta previamente agendada, liberando o horário para outros pacientes.
+* Receber notificação de lembrete → Paciente recebe notificações automáticas sobre o status da consulta (lembretes antes da consulta).
+* Visualizar histórico de consultas → Paciente acessa o histórico de suas consultas anteriores, incluindo informações sobre médicos, informações sobre a receita médica e tratamentos realizados.
+
+### Atendente
+
+* Gerenciar agenda de médicos → Atendente organiza a agenda de médicos, incluindo, modificando ou removendo horários disponíveis.
+* Confirmar ou reagendar consulta → Atendente confirma a consulta ou altera o horário, de acordo com a solicitação do paciente ou médico.
+* Cancelar consulta → Atendente pode cancelar uma consulta, alterando a agenda do médico e notificando o paciente.
+* Verificar elegibilidade do plano de saúde → Atendente verifica se o paciente tem cobertura do plano de saúde para a consulta agendada.
+
+### Médico
+
+* Acessar Agenda Pessoal → O médico consulta sua agenda de consultas agendadas para visualizar horários disponíveis e ocupados.
+* Configurar Horários Livres → O médico define os horários disponíveis para atendimento, ajustando conforme sua disponibilidade.
+* Registrar Observações de Consulta → O médico registra informações sobre o atendimento, como diagnóstico ou prescrição.
+* Visualizar Histórico de Pacientes → O médico acessa o histórico de consultas do paciente para obter informações sobre tratamentos anteriores.
+
+Plano de Saúde
+
+Validar Consulta para Autorização → O plano de saúde verifica se o paciente tem direito ao atendimento conforme seu plano.
+
+Gerar Relatório para Auditoria → O plano de saúde gera relatórios para auditoria e verificação das consultas realizadas, visando o faturamento.
+
+
+
+----------------------------------------
 
 ##  Priorização de requisitos
 
