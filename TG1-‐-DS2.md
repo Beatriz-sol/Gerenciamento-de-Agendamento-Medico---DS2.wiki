@@ -55,11 +55,10 @@ Será desenvolvido um sistema para gerenciamento de consultas médicas online. P
 * Confiabilidade: Garantir que agendamentos não sejam perdidos ou duplicados.
 * Escalabilidade: Suporte a clínicas e especialidades conforme o sistema.
 
-
-==ok, corrigido primeira parte
+------------------------------
 
 ## 2-) Caso de uso resumido:
-------------------------------
+
 ### Paciente
 
 * Agendar consulta → Paciente escolhe a especialidade e um horário disponível para marcar a consulta.
@@ -82,14 +81,11 @@ Será desenvolvido um sistema para gerenciamento de consultas médicas online. P
 * Registrar Observações de Consulta → O médico registra informações sobre o atendimento, como diagnóstico ou prescrição.
 * Visualizar Histórico de Pacientes → O médico acessa o histórico de consultas do paciente para obter informações sobre tratamentos anteriores.
 
-Plano de Saúde
+### Plano de Saúde
 
-Validar Consulta para Autorização → O plano de saúde verifica se o paciente tem direito ao atendimento conforme seu plano.
+* Validar Consulta para Autorização → Plano de saúde verifica se o paciente tem direito ao atendimento conforme seu plano.
 
-Gerar Relatório para Auditoria → O plano de saúde gera relatórios para auditoria e verificação das consultas realizadas, visando o faturamento.
-
-
-
+1 e 2 ok
 ----------------------------------------
 
 ##  Priorização de requisitos
