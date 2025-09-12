@@ -55,7 +55,6 @@ Será desenvolvido um sistema para gerenciamento de consultas médicas online. P
 * Confiabilidade: Garantir que agendamentos não sejam perdidos ou duplicados.
 * Escalabilidade: Suporte a clínicas e especialidades conforme o sistema.
 
-------------------------------
 
 ## 2-) Caso de uso resumido:
 
@@ -85,8 +84,6 @@ Será desenvolvido um sistema para gerenciamento de consultas médicas online. P
 
 * Validar Consulta para Autorização → Plano de saúde verifica se o paciente tem direito ao atendimento conforme seu plano.
 
-1 e 2 ok
-----------------------------------------
 
 ## 3-) Caso de uso crítico 
 
@@ -106,7 +103,7 @@ O caso de uso mais crítico identificado seria o agendamento, que tem como objet
 * Notificação enviada ao paciente e ao médico.
 * Agenda do médico atualizada de acordo com os agendamentos.
 
-**Fluxo principal**
+### Fluxo principal
 
 * Paciente acessa a área de agendamentos.
 * Sistema exibe especialidades médicas e horários disponíveis.
@@ -116,35 +113,30 @@ O caso de uso mais crítico identificado seria o agendamento, que tem como objet
 * Sistema registra a consulta, gera um ID e envia notificação de confirmação por e-mail/SMS/entre outros aplicativos de mensagens.
 * Agenda do médico é atualizada.
 
-### **Fluxos alternativos**
+### Fluxos alternativos
 
-A1 – Horário indisponível
+**A1 – Horário indisponível:**
 
-Sistema identifica que o horário já foi preenchido.
+* Sistema identifica que o horário já foi preenchido.
+* Sistema sugere horários alternativos próximos.
+* Paciente escolhe novo horário.
 
-Sistema sugere horários alternativos próximos.
+**A2 – Paciente deseja reagendar imediatamente:**
 
-Paciente escolhe novo horário → volta ao passo 5.
+* Paciente seleciona outro horário antes de confirmar.
+* Sistema atualiza escolha.
 
-A2 – Paciente deseja reagendar imediatamente
+### Exceções
 
-Paciente seleciona outro horário antes de confirmar.
+**E1 – Falha de conexão**
 
-Sistema atualiza escolha → volta ao passo 5.
+* Sistema exibe mensagem de erro.
+* Paciente pode tentar novamente após reconexão.
 
-Exceções
+**E2 – Falha no banco de dados**
 
-E1 – Falha de conexão
-
-Sistema exibe mensagem de erro.
-
-Paciente pode tentar novamente após reconexão.
-
-E2 – Falha no banco de dados
-
-Sistema informa indisponibilidade temporária.
-
-Agendamento não é concluído.
+* Sistema informa indisponibilidade temporária.
+* Agendamento não é concluído.
 
 -------------------
 
