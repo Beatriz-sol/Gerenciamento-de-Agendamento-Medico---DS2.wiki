@@ -28,7 +28,6 @@ Será desenvolvido um sistema para gerenciamento de consultas médicas online. P
 
 ### Clientes:
  * Hospitais, consultórios médicos e clinicas que contratam o software para assim gerenciar a agenda.
- * Sistema de saúde publico;
 
 ### Usuário direto:
 * Pacientes:
