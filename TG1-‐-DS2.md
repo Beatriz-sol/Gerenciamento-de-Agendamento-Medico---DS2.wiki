@@ -88,164 +88,63 @@ Será desenvolvido um sistema para gerenciamento de consultas médicas online. P
 1 e 2 ok
 ----------------------------------------
 
-##  Priorização de requisitos
+## 3-) Caso de uso crítico 
 
-### Funcionalidades essenciais
-* Cadastro e login de usuários (pacientes, médicos, atendentes, admin)
-* Agenda de consultas com agendamento, reagendamento e cancelamento
-* Notificações automáticas por e-mail/SMS/WhatsApp, assim que marcar a consulta e em breves períodos até o dia da consulta
-* Histórico de consultas acessível ao paciente e médico
-* Conformidade com LGPD 
-* Confirmação de presença do paciente
-* Médico controla seus horários livres
-* Controle de capacidade por horário (evitar overbooking)
-* Backup automático de dados críticos
-* Validação de dados médicos básicos (alergias, etc.)
+O caso de uso mais crítico identificado seria o agendamento, que tem como objetivo permitir que um paciente agende uma consulta médica de forma autônoma, validando disponibilidade do médico e registrando o compromisso na agenda.
 
-### Funcionalidades importantes
-* Relatórios para gestores como de ocupação, não comparecimento e estatísticas
-* Fila de espera automatizada
-* Integração com agendas virtuais (exemplo via google)
-* Pagamento online, pagando 50% para agendar (garantindo sua reserva) e o restante após a consulta, via aplicativo
-* Sistema de avaliação pós-consulta (feedback dos pacientes)
-* Exportação de dados para auditoria/compliance
+* Atores principais: Paciente (primário).
+* Atores secundários: Atendentes, médicos e plano de saúde.
 
-### Funcionalidade desejaveis 
-* Aplicativo mobile para usuários finais (Android/iOS)
-* Teleconsulta integrada (chamada de vídeo)
-* Reconhecimento de voz para acessibilidade
-* Integração com convênios e planos de saúde
-* Notificação por push no celular
+**Pré-condições:**
 
-### Funcionalidades que não serão implementadas
-* Prescrição médica digital integrada
-* Chat online com médicos
-* Integração com farmácias ou laboratórios externos
+* Paciente deve estar cadastrado e autenticado.
+* Agenda do médico deve estar previamente disponível.
 
-# Padrões fundamentais de qualidade do produto: 
+**Pós-condições:**
 
-## Segurança 
-A segurança do sistema deve garantir a proteção dos dados pessoais e sensíveis dos pacientes, de acordo com a LGPD. Para isso, as informações serão criptografadas tanto no banco de dados quanto durante a transmissão pela internet. O acesso ocorrerá por autenticação segura, com senhas fortes, autenticação em dois fatores para perfis críticos e controle de acesso por papéis, assegurando que cada usuário visualize apenas dados permitidos de acordo ao seu perfil. Além disso, é essencial manter registros de auditoria das ações realizadas, backups automáticos e medidas de alta disponibilidade, garantindo a confidencialidade, integridade e confiabilidade do sistema.
- 
-## Usabilidade
-O agendamento será oferecido com uma interface simples e intuitiva para qualquer tipo de usuário, no primeiro acesso será oferecido um tutorial especializado para cada tipo de usuário, impedindo qualquer barreira tecnológica.
+* Consulta registrada com ID único e status “Confirmada”.
+* Notificação enviada ao paciente e ao médico.
+* Agenda do médico atualizada de acordo com os agendamentos.
 
-## Disponibilidade
-O sistema estará acessível 24 horas por dia, 7 dias por semana, para atender pacientes e profissionais de saúde a qualquer momento.
+**Fluxo principal**
 
-## Segurança
-A segurança é fundamental para proteger os dados médicos e pessoais dos pacientes, em conformidade com a LGPD.
+* Paciente acessa a área de agendamentos.
+* Sistema exibe especialidades médicas e horários disponíveis.
+* Paciente seleciona especialidade médica desejada e horário.
+* Sistema valida disponibilidade do horário dentro da agenda do médico referente a especialidade.
+* Paciente confirma agendamento.
+* Sistema registra a consulta, gera um ID e envia notificação de confirmação por e-mail/SMS/entre outros aplicativos de mensagens.
+* Agenda do médico é atualizada.
 
-## Desempenho
-O sistema deve ter uma resposta rápida para evitar atrasos no processo de agendamento e nas consultas de dados.
+### **Fluxos alternativos**
 
-## Confiabilidade
-Para garantir que os agendamentos não sejam perdidos ou duplicados, o sistema utilizará um controle de transações que assegura a integridade dos dados.
+A1 – Horário indisponível
 
-## Escalabilidade
-O sistema será projetado para suportar o crescimento do número de clínicas, especialidades e usuários.
+Sistema identifica que o horário já foi preenchido.
 
-## Objetivos de cada ator:
-# Paciente
-Objetivo: Agendar, reagendar e cancelar consultas com autonomia e facilidade, a qualquer momento e de qualquer lugar. O paciente quer receber lembretes automáticos para não esquecer a consulta, visualizar seu histórico médico e de agendamentos, e manter seus dados pessoais seguros, em conformidade com a LGPD.
+Sistema sugere horários alternativos próximos.
 
-# Atendente
-Objetivo: Gerenciar a agenda de consultas de forma eficiente e organizada, otimizar a comunicação com pacientes e médicos, e reduzir o número de faltas. O atendente busca agilidade no processo de agendamento, acesso em tempo real à disponibilidade dos profissionais e a capacidade de gerar relatórios para o gerenciamento da clínica.
+Paciente escolhe novo horário → volta ao passo 5.
 
-# Plano de saúde
-Objetivo: Otimizar o processo de autorização e verificação de elegibilidade para as consultas. O plano de saúde busca agilizar a comunicação com a clínica e o paciente, garantir a conformidade nas transações e facilitar o processamento de pagamentos e a auditoria de serviços.
+A2 – Paciente deseja reagendar imediatamente
 
-# Médico
-Objetivo: Ter controle total sobre sua agenda e horários disponíveis, visualizar o histórico de consultas de seus pacientes e acessar informações essenciais para o atendimento. O médico quer um sistema que facilite a gestão de sua rotina, permitindo focar na consulta sem se preocupar com a logística de agendamentos.
+Paciente seleciona outro horário antes de confirmar.
 
-## Casos de Uso Resumidos
-### 1- Agendar uma Consulta:
-O paciente escolhe um médico e um horário para a consulta.
+Sistema atualiza escolha → volta ao passo 5.
 
-### 2- Gerenciar Agenda:
-O atendente visualiza, reagenda ou cancela consultas e gerencia a disponibilidade dos médicos.
+Exceções
 
-### 3- Verificar Elegibilidade do Plano de Saúde:
- O atendente ou o sistema verifica a elegibilidade do paciente com o plano de saúde para autorizar a consulta.
+E1 – Falha de conexão
 
-### 4- Receber Notificação de Consulta:
- O paciente recebe lembretes automáticos sobre seu agendamento.
+Sistema exibe mensagem de erro.
 
-### 5- Gerar Relatório de Ocupação:
- O atendente gera relatórios sobre a taxa de ocupação dos médicos e o número de faltas.
+Paciente pode tentar novamente após reconexão.
 
-### 6- Configurar Horários Livres:
- O médico define e ajusta seus horários de atendimento na agenda.
+E2 – Falha no banco de dados
 
-## Fluxos Alternativos e de Exceção
-### 1. Caso de Uso: Agendar uma Consulta
-- Fluxo Alternativo: Se o paciente tentar agendar um horário que já foi preenchido, o sistema exibirá uma mensagem de erro e sugerirá horários alternativos.
-- Exceção: Se houver uma falha de conexão com o banco de dados durante o agendamento, o sistema informará o paciente e solicitará que ele tente novamente.
-### 2. Caso de Uso: Gerenciar Agenda
-- Fluxo Alternativo: Se o atendente tentar cancelar um agendamento com menos de 24 horas de antecedência, o sistema emitirá um alerta, mas permitirá a ação.
-- Exceção: Se o sistema falhar ao salvar as alterações na agenda, uma notificação de erro será exibida para o atendente.
-### 3. Caso de Uso: Verificar Elegibilidade do Plano de Saúde
-- Fluxo Alternativo: Se a verificação do plano de saúde falhar, o sistema exibirá uma mensagem indicando o erro e permitirá que o atendente tente a verificação novamente.
-- Exceção: Se o plano de saúde não autorizar a consulta por falta de cobertura, o sistema notificará o atendente, que poderá informar o paciente sobre as opções de pagamento particular.
+Sistema informa indisponibilidade temporária.
 
-## Descrição casos de uso
-## Caso de Uso 1: Agendar uma Consulta
-Este caso de uso permite que um paciente agende uma consulta de forma autônoma e online.
-
-## Ator Principal: Paciente
-## Objetivo: O paciente deseja marcar uma consulta de forma simples e rápida.
-
-## Pré-condições:
- O paciente deve estar cadastrado e logado no sistema.
-
-## Fluxo Principal:
-1- O paciente acessa a área de agendamentos.
-
-2- O sistema exibe opções de médicos, especialidades e horários disponíveis.
-
-3- O paciente seleciona o médico, a especialidade e um horário desejado.
-
-4- O paciente confirma a consulta.
-
-5- O sistema valida a disponibilidade, registra o agendamento e envia uma notificação de confirmação.
-
-## Caso de Uso 2: Gerenciar Agenda
-Este caso de uso permite que o atendente controle e organize a agenda de agendamentos.
-## Ator Principal: Atendente
-## Objetivo: O atendente precisa gerenciar, reagendar ou cancelar consultas de pacientes.
-## Pré-condições:
-O atendente deve estar autenticado e ter permissões adequadas.
-## Fluxo Principal:
-1- O atendente acessa o sistema com suas credenciais.
-
-2- O sistema verifica as permissões do atendente.
-
-3- O atendente acessa o painel de gerenciamento da agenda.
-
-4- O atendente pode visualizar a agenda por dia, semana ou médico.
-
-5- Para um agendamento, ele pode reagendar, cancelar ou marcar a presença do paciente.
-
-6- O sistema atualiza a agenda e notifica as partes envolvidas, se aplicável.
-
-## Caso de Uso 3: Visualizar Histórico do Paciente
-Este caso de uso permite que o médico acesse o histórico de consultas e dados do paciente para um atendimento mais completo.
-## Ator Principal: Médico
-## Objetivo: O médico quer consultar o histórico de saúde do paciente antes e durante a consulta.
-## Pré-condições:
-O médico deve estar autenticado. O paciente deve ter histórico de consultas no sistema.
-
-## Fluxo Principal:
-1- O médico acessa o sistema.
-
-2- O médico busca o paciente por nome ou código.
-
-3- O sistema exibe o perfil do paciente.
-
-4- O médico acessa o histórico de consultas do paciente, incluindo data, hora e motivo.
-
-5- O médico pode ver as informações de saúde básicas do paciente, como alergias e medicamentos.
-
+Agendamento não é concluído.
 
 -------------------
 
