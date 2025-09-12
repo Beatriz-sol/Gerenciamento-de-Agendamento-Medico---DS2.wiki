@@ -139,6 +139,5 @@ O caso de uso mais crítico identificado seria o agendamento, que tem como objet
 * Agendamento não é concluído.
 
 -------------------
-
-<img width="360" height="568" alt="image" src="https://github.com/user-attachments/assets/82b57ecf-9cf1-46a8-a223-08f8aceade94" />
+<img width="309" height="501" alt="image" src="https://github.com/user-attachments/assets/244aaf18-9e64-4d61-af98-903793cdfee8" />
 
