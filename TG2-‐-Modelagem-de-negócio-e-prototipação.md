@@ -9,3 +9,12 @@
 O formato que escolhemos abordar foi o padrão de carrinho de compras.
 
 ## 3-) Descreva como a modelagem foi realizada. Por exemplo, quais partes foram definidas usando padrões de análise e quais modificações foram realizadas; quais partes foram descritas tendo como base os casos de uso, etc.
+
+.....
+
+## 4-) Prototipação das telas
+
+**Tela de login:** Tem como objetivo permitir o acesso dos diferentes perfis de usuários do sistema: Paciente, Hospital e Agendamento. Para acessar o perfil desejado, na parte superior o usuário seleciona o perfil desejado, em seguida ele solicita os dados de acordo, após informações inseridas, o botão "Entrar" valida os dados, dando acesso a outras telas de acordo com o perfil selecionado.
+
+<img width="198" height="441" alt="image" src="https://github.com/user-attachments/assets/4122f600-dc77-403d-a0e3-a3f153fea08f" />
+
