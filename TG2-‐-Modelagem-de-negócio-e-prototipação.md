@@ -14,6 +14,8 @@ O formato que escolhemos abordar foi o padrão de carrinho de compras.
 
 ## 4-) Prototipação das telas
 
+https://www.figma.com/design/EKW4iXHdzaJxKKTXW1c7u5/Untitled?node-id=0-1&p=f&t=aWA4E0BYTQqR52dM-0
+
 **Tela de login:** Tem como objetivo permitir o acesso dos diferentes perfis de usuários do sistema: Paciente, Hospital e Agendamento. Para acessar o perfil desejado, na parte superior o usuário seleciona o perfil desejado, em seguida ele solicita os dados de acordo, após informações inseridas, o botão "Entrar" valida os dados, dando acesso a outras telas de acordo com o perfil selecionado.
 
 <img width="198" height="441" alt="image" src="https://github.com/user-attachments/assets/4122f600-dc77-403d-a0e3-a3f153fea08f" />
