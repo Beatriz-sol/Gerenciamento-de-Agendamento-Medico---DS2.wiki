@@ -1,6 +1,6 @@
 ## 1-) Modelagem de domínio
 
-<img width="741" height="589" alt="image" src="https://github.com/user-attachments/assets/3fbc7d6f-b431-4b17-bf21-b2811c5ea177" />
+<img width="733" height="589" alt="image" src="https://github.com/user-attachments/assets/457e2427-2e9c-4143-a779-547106ccb250" />
 
 
 
