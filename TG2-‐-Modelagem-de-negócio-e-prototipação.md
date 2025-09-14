@@ -1,7 +1,6 @@
 ## 1-) Modelagem de domínio
 
-<img width="733" height="589" alt="image" src="https://github.com/user-attachments/assets/457e2427-2e9c-4143-a779-547106ccb250" />
-
+<img width="1231" height="970" alt="ModeloDeDomínio drawio" src="https://github.com/user-attachments/assets/dc13e154-25cf-42be-ab4e-472c44abf128" />
 
 
 ## 2-) Formato escolhido da modelagem
