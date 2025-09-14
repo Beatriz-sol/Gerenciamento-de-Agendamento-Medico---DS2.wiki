@@ -20,6 +20,8 @@ https://www.figma.com/design/EKW4iXHdzaJxKKTXW1c7u5/Untitled?node-id=0-1&p=f&t=a
 
 <img width="198" height="441" alt="image" src="https://github.com/user-attachments/assets/4122f600-dc77-403d-a0e3-a3f153fea08f" />
 
+----------------------------------------------------------------------------------------
+
 **Interface principal para o paciente:** Essa tela será a interface principal para o paciente, funcionando como um painel simples e intuitivo, trazendo informações de forma rápida e visual.
 
 **Funcionalidades:**
