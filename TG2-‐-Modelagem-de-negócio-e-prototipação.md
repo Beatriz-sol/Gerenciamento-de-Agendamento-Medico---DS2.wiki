@@ -31,7 +31,7 @@ https://www.figma.com/design/EKW4iXHdzaJxKKTXW1c7u5/Untitled?node-id=0-1&p=f&t=a
 * Exames: mostra o número de exames que o paciente tem pendentes ou já registrados no sistema.
 * Saúde : traz um status geral da saúde do paciente, baseada em registros médicos já apresentados.
 
-Já na lateral esquerda, apresentam ícones que acessam outras funcionalidades de acordo com acesso permitido. Permitindo voltar a página inicial e históricos de exames para pacientes.
+Já na lateral esquerda, apresentam ícones que acessam outras funcionalidades de acordo com acesso permitido. Permitindo voltar a página inicial e históricos de exames para pacientes, tendo como o botão de documentos o encaminhamento para área de planos de saúde.
 
 <img width="240" height="517" alt="Captura de tela 2025-09-14 020707" src="https://github.com/user-attachments/assets/c84de49e-2f7f-44ad-bcf6-7867c6c3471b" />
 
