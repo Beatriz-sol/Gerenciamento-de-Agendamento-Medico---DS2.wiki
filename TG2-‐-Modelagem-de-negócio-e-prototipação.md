@@ -39,7 +39,7 @@ Já na lateral esquerda, apresentam ícones que acessam outras funcionalidades d
 
 **Interface principal do médico:** Essa é a tela principal do médico, funcionando como um painel de gestão hospitalar e acompanhamento de pacientes. 
 
-**Funcionalidades: **
+**Funcionalidades:**
 
 * Taxa de ocupação: mostra a porcentagem de leitos ocupados no hospital ou clínica.
 * Emergência: indica a quantidade de casos de emergência em andamento, destacando situações críticas que precisam de atenção imediata.
