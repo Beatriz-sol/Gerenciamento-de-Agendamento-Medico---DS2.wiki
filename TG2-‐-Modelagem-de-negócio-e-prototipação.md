@@ -52,5 +52,30 @@ Já na barra lateral esquerda, os ícones são semelhantes aos da tela do pacien
 
 -------------------------------------------------------------------------------------------------------------------
 
+**Interface principal do agendamento:** Essa tela será ultilizada pelos funcionários rensposáveis pelo agendamento e encaminhamento médico, funcionando como um painel de controle, organizando os pedidos encaminhados dos pacientes.
+
+**Funcionalidades:**
+
+* Resumo do dia (botões superiores):
+ * Total hoje: número total de agendamentos registrados.
+ * Confirmados: consultas já aprovadas e validadas.
+ * Pendentes: agendamentos aguardando confirmação do médico.
+ * Cancelados: consultas desmarcadas, seja pelo paciente ou pela equipe.
+ * Concluídos: atendimentos já realizados e finalizados no sistema.
+
+* Agendamentos de hoje (lista central):
+ * Cards com pacientes: Exibe todos os pacientes com agendamentos do dia, informando status, médico rensposável e ações rápidas (como: editar ou cancelar agendamento).
+ * Botões de controle: Exibe a possibilidade de inserir um novo paciente na agenda e o filtrar que organiza os agendamentos por status, médico ou horário.
+
+* Lista de espera:
+ * Área para visualizar pacientes que solicitaram consulta, mas ainda não foram encaixados em um horário específico.
+
+Já na barra lateral esquerda, os ícones são semelhantes à outras telas,porém com permissões diferentes, permitindo os funcionários visualizarem agendas médicas, acessar informações básicas de pacientes e encaminhar solicitações para aprovações médicas.
+
+<img width="250" height="542" alt="image" src="https://github.com/user-attachments/assets/a3c36572-e069-4413-9966-a43a2ca170fd" />
+
+--------------------------------------------------------------------------------------------------------------------------------
+
+
 
 
