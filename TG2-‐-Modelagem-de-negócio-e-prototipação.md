@@ -75,6 +75,31 @@ Já na barra lateral esquerda, os ícones são semelhantes à outras telas,poré
 
 --------------------------------------------------------------------------------------------------------------------------------
 
+**Interface principal plano de saúde:** Essa tela é utilizada para o gerenciamento de autorizações de procedimentos junto aos planos de saúde, encaminhado através do agendamento e pacientess.
+
+**Funcionalidades:**
+
+**Resumo do dia (botões superiores):**
+
+* Total hoje: número total de solicitações de autorização recebidas.
+* Aprovados: pedidos já liberados pelo plano de saúde.
+* Pendentes: solicitações em análise, aguardando resposta.
+* Rejeitados: pedidos negados pelo plano.
+* Tempo médio: tempo médio de resposta das autorizações no dia, exibido em horas.
+
+**Barra central:**
+* É exibido um botão de navegabilidade entre diferentes páginas.
+
+**Autorizações Pendentes (lista central):**
+
+* Ferramentas de busca e filtro 
+* Apresenta os pacientes que aguardam liberação.
+* Nome do paciente e número da solicitação (ID)
+* Botões de ação rápida: é exibido o botão confirmar (para aprovação), rejeitar (para negar solicitação) e dados do paciente (para informações mais de talhadas).
+
+<img width="248" height="546" alt="image" src="https://github.com/user-attachments/assets/b01c9d13-19e9-40af-904f-9164012dbb09" />
+
+
 
 
 
