@@ -35,4 +35,22 @@ Já na lateral esquerda, apresentam ícones que acessam outras funcionalidades d
 
 <img width="240" height="517" alt="Captura de tela 2025-09-14 020707" src="https://github.com/user-attachments/assets/c84de49e-2f7f-44ad-bcf6-7867c6c3471b" />
 
+-------------------------------------------------------------------------------
+
+**Interface principal do médico:** Essa é a tela principal do médico, funcionando como um painel de gestão hospitalar e acompanhamento de pacientes. 
+
+**Funcionalidades: **
+
+* Taxa de ocupação: mostra a porcentagem de leitos ocupados no hospital ou clínica.
+* Emergência: indica a quantidade de casos de emergência em andamento, destacando situações críticas que precisam de atenção imediata.
+* Fila de agendamento: botão para acessar a lista de pacientes aguardando consultas ou procedimentos, já encaminhada do agendamento, apenas aguardando a aprovação do médico.
+* Pacientes hoje: apresenta o número total de pacientes atendidos no dia de acordo com a especialidade so médico, com a comparação percentual em relação ao dia anterior.
+
+Já na barra lateral esquerda, os ícones são semelhantes aos da tela do paciente,porém tem permissões a diferentes páginas, como lista e informações do paciente, exames solicitados, medicamentos e prescrições.
+
+<img width="244" height="532" alt="image" src="https://github.com/user-attachments/assets/236ab228-37eb-47a4-b84e-342f37017850" />
+
+-------------------------------------------------------------------------------------------------------------------
+
+
 
