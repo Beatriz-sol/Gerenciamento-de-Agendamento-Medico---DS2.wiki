@@ -33,7 +33,6 @@ https://www.figma.com/design/EKW4iXHdzaJxKKTXW1c7u5/Untitled?node-id=0-1&p=f&t=a
 
 Já na lateral esquerda, apresentam ícones que acessam outras funcionalidades de acordo com acesso permitido. Permitindo voltar a página inicial e históricos de exames para pacientes.
 
-Perfil/configurações
 <img width="240" height="517" alt="Captura de tela 2025-09-14 020707" src="https://github.com/user-attachments/assets/c84de49e-2f7f-44ad-bcf6-7867c6c3471b" />
 
 
