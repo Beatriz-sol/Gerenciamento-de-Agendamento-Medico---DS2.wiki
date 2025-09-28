@@ -57,3 +57,36 @@ O sistema de Agendamento Médico deve garantir agilidade e estabilidade em todas
 
 
 # 5.Crie uma seção para descrever regras de negócio.
+
+//editar
+Paciente
+
+O paciente pode cancelar a consulta até 24 horas antes do horário marcado.
+
+Cada paciente deve possuir CPF único no sistema.
+
+Pacientes menores de idade devem estar vinculados a um responsável legal.
+
+Médico
+
+O médico pode bloquear horários de sua agenda, mas deve manter uma disponibilidade mínima semanal definida pela clínica.
+
+O médico só pode acessar o prontuário de pacientes que atendeu.
+
+O registro de atendimento deve conter informações mínimas obrigatórias (diagnóstico, prescrição ou observações).
+
+Atendente
+
+O atendente pode marcar, alterar ou cancelar consultas em nome do paciente.
+
+O atendente deve validar o convênio antes de confirmar a consulta.
+
+Apenas o atendente pode efetuar alterações administrativas na agenda do médico, mediante autorização.
+
+Sistema
+
+O sistema deve enviar notificações automáticas em T-24h e T-2h antes da consulta.
+
+Em caso de no-show (falta do paciente), após 3 ocorrências consecutivas, o paciente deve sofrer bloqueio temporário de reagendamento.
+
+O sistema deve registrar log de todas as alterações feitas em agendas, consultas e prontuários, para auditoria.
