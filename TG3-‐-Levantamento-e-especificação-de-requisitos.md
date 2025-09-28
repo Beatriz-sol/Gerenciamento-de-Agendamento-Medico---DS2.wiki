@@ -15,8 +15,21 @@ O formato criado, foi seguido de acordo com o modelo de Especificação Suplemen
 
 # 3. Crie uma seção para descrever os requisitos funcionais. Esses requisitos podem ser descritos utilizando casos de uso.
 
+*** Requisitos funcionais paciente:**
+<img width="372" height="463" alt="image" src="https://github.com/user-attachments/assets/8585c51f-80e5-4843-80c1-4e81f1101723" />
+* (Para melhor descrição acesse nossa especificação suplementar)
 
+* **Requisitos funcionais médico:**
+<img width="343" height="252" alt="image" src="https://github.com/user-attachments/assets/05617c89-341e-44ae-942e-577db302d2ff" />
+* (Para melhor descrição acesse nossa especificação suplementar)
 
+* **Requisitos funcionais atendente:**
+<img width="390" height="480" alt="image" src="https://github.com/user-attachments/assets/61362a32-1f38-433e-a6bd-f253730510b8" />
+* (Para melhor descrição acesse nossa especificação suplementar)
+
+* **Requisitos funcionais plano de saúde:**
+<img width="545" height="240" alt="image" src="https://github.com/user-attachments/assets/881a0c67-4c1a-4622-913a-ead9ab00767b" />
+* (Para melhor descrição acesse nossa especificação suplementar)
 
 # 4. Crie seções para descrever os requisitos não funcionais.
 
