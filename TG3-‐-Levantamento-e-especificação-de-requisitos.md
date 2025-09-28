@@ -4,8 +4,14 @@ Este documento apresenta a Especificação Suplementar do Sistema de Agendamento
 [📄 Especificação Suplementar (PDF)](https://github.com/Beatriz-sol/Gerenciamento-de-Agendamento-Medico---DS2/raw/main/TG3/Especifica%C3%A7%C3%A3oSuplementar.pdf)
 
 
-
 # 2. O template dos requisitos suplementares deve ser utilizado para construir a especificação.
+O formato criado, foi seguido de acordo com o modelo de Especificação Suplementar, analisando as seguintes partes:
+
+* Histórico de Revisões
+* Introdução
+* Requisitos Funcionais 
+* Requisitos Não Funcionais 
+* Regras de Negócio
 
 # 3. Crie uma seção para descrever os requisitos funcionais. Esses requisitos podem ser descritos utilizando casos de uso.
 
