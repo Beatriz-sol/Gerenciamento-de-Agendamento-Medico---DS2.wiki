@@ -33,4 +33,27 @@ O formato criado, foi seguido de acordo com o modelo de Especificação Suplemen
 
 # 4. Crie seções para descrever os requisitos não funcionais.
 
+### Segurança
+* Toda utilização requer autenticação do usuário.
+* Médicos e atendentes devem ter autenticação em dois fatores.
+* Dados sensíveis devem estar criptografados.
+* O sistema deve estar em conformidade com a LGPD, garantindo privacidade e consentimento dos pacientes.
+
+### Usabilidade - Fatores Humanos
+
+* O paciente deve ser capaz de visualizar claramente as informações em telas de computador ou dispositivos móveis.
+* O texto deve ter tamanho e contraste suficientes para leitura em diferentes distâncias e dispositivos.
+
+Velocidade, facilidade de uso e processamento com baixa taxa de erros são de suma importância na marcação de consultas médicas. O paciente deseja agendar ou cancelar rapidamente, caso contrário poderá abandonar o processo ou entrar em contato por outros canais, o que compromete a experiência de atendimento.
+O médico ou atendente muitas vezes está focado no paciente presencial ou em outras tarefas, e não na tela do sistema. Portanto, sinais e alertas devem ser informados também por notificações sonoras ou visuais destacados, e não apenas por mensagens de texto.
+
+### Confiabilidade - Facilidade de recuperação
+
+Caso ocorrer uma falha no uso de um serviço externo (como autorização de convênio, integração de pagamento), o sistema deve buscar uma solução local, como salvar o agendamento em fila de processamento ou permitir o agendamento como particular temporariamente. Dessa forma, o processo do paciente não é interrompido e pode ser finalizado posteriormente.
+
+### Desempenho
+
+O sistema de Agendamento Médico deve garantir agilidade e estabilidade em todas as operações, de modo a proporcionar uma boa experiência para pacientes, médicos e atendentes. O tempo de resposta para consultas de agenda deve ser rápido, atendendo a um limite de até 2 segundos em 95% dos casos, de forma que o usuário consiga visualizar os horários disponíveis sem um longo tempo.
+
+
 # 5.Crie uma seção para descrever regras de negócio.
