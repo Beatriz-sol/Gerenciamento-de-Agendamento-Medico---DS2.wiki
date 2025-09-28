@@ -17,18 +17,22 @@ O formato criado, foi seguido de acordo com o modelo de Especificação Suplemen
 
 * **Requisitos funcionais paciente:**
 <img width="372" height="463" alt="image" src="https://github.com/user-attachments/assets/8585c51f-80e5-4843-80c1-4e81f1101723" />
+
 (OBS: Para melhor descrição acesse nossa especificação suplementar)
 
 * **Requisitos funcionais médico:**
 <img width="343" height="252" alt="image" src="https://github.com/user-attachments/assets/05617c89-341e-44ae-942e-577db302d2ff" />
+
 (OBS: Para melhor descrição acesse nossa especificação suplementar)
 
 * **Requisitos funcionais atendente:**
 <img width="390" height="480" alt="image" src="https://github.com/user-attachments/assets/61362a32-1f38-433e-a6bd-f253730510b8" />
+
 (OBS: Para melhor descrição acesse nossa especificação suplementar)
 
 * **Requisitos funcionais plano de saúde:**
 <img width="545" height="240" alt="image" src="https://github.com/user-attachments/assets/881a0c67-4c1a-4622-913a-ead9ab00767b" />
+
 (OBS: Para melhor descrição acesse nossa especificação suplementar)
 
 # 4. Crie seções para descrever os requisitos não funcionais.
@@ -58,35 +62,22 @@ O sistema de Agendamento Médico deve garantir agilidade e estabilidade em todas
 
 # 5.Crie uma seção para descrever regras de negócio.
 
-//editar
-Paciente
+### Paciente
+* O paciente pode cancelar a consulta até 24 horas antes do horário marcado.
+* Cada paciente deve possuir cadastro único no sistema.
+* Pacientes menores de idade devem estar vinculados a um responsável legal.
 
-O paciente pode cancelar a consulta até 24 horas antes do horário marcado.
+### Médico
+* O médico pode bloquear horários de sua agenda, mas deve manter uma disponibilidade mínima semanal definida pela clínica.
+* O médico pode acessar o prontuário de pacientes que tenham uma consulta previamente agendada com ele, permitindo revisar histórico e exames antes do atendimento.
+* O registro de atendimento deve conter informações mínimas obrigatórias (diagnóstico, prescrição ou observações).
 
-Cada paciente deve possuir CPF único no sistema.
+### Atendente
+* O atendente pode marcar, alterar ou cancelar consultas em nome do paciente.
+* O atendente deve validar o convênio antes de confirmar a consulta.
+* Apenas o atendente pode efetuar alterações administrativas na agenda do médico, mediante autorização.
 
-Pacientes menores de idade devem estar vinculados a um responsável legal.
-
-Médico
-
-O médico pode bloquear horários de sua agenda, mas deve manter uma disponibilidade mínima semanal definida pela clínica.
-
-O médico só pode acessar o prontuário de pacientes que atendeu.
-
-O registro de atendimento deve conter informações mínimas obrigatórias (diagnóstico, prescrição ou observações).
-
-Atendente
-
-O atendente pode marcar, alterar ou cancelar consultas em nome do paciente.
-
-O atendente deve validar o convênio antes de confirmar a consulta.
-
-Apenas o atendente pode efetuar alterações administrativas na agenda do médico, mediante autorização.
-
-Sistema
-
-O sistema deve enviar notificações automáticas em T-24h e T-2h antes da consulta.
-
-Em caso de no-show (falta do paciente), após 3 ocorrências consecutivas, o paciente deve sofrer bloqueio temporário de reagendamento.
-
-O sistema deve registrar log de todas as alterações feitas em agendas, consultas e prontuários, para auditoria.
+### Sistema
+* O sistema deve enviar notificações automáticas em 24h e 2h antes da consulta.
+* Em caso de falta do paciente, após 3 ocorrências consecutivas, o paciente deve sofrer bloqueio temporário de reagendamento.
+* O sistema deve registrar log de todas as alterações feitas em agendas, consultas e prontuários, para auditoria.
