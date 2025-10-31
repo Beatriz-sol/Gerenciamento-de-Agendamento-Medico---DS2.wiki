@@ -5,8 +5,7 @@
 
 ## Controlador
 
-### O padrão Controlador foi aplicado por meio da classe ControleDeAgendamento, que atua como intermediária entre a interface de agendamento e as regras do caso de uso. Essa classe é responsável por coordenar todas as ações do processo de agendamento, incluindo solicitar as disponibilidades da agenda médica, confirmar o slot selecionado, criar o objeto Consulta e acionar o envio de notificação.
-Dessa forma, o ControleDeAgendamento centraliza a lógica de aplicação e evita que a interface assuma responsabilidades de domínio.
+### O padrão Controlador foi aplicado por meio da classe ControleDeAgendamento, que atua como intermediária entre a interface de agendamento e as regras do caso de uso. Essa classe é responsável por coordenar todas as ações do processo de agendamento, incluindo solicitar as disponibilidades da agenda médica, confirmar o slot selecionado, criar o objeto Consulta e acionar o envio de notificação. Dessa forma, o ControleDeAgendamento centraliza a lógica de aplicação e evita que a interface assuma responsabilidades de domínio.
 
 ## Criador
 
