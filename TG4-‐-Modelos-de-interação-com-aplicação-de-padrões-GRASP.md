@@ -6,16 +6,16 @@ Descreva como os padrões foram aplicados e o motivo de sua utilização.
 
 ## Controlador
 
-O padrão Controlador foi aplicado por meio da classe ControleDeAgendamento, que atua como intermediária entre a interface de agendamento e as regras do caso de uso. Essa classe é responsável por coordenar todas as ações do processo de agendamento, incluindo solicitar as disponibilidades da agenda médica, confirmar o slot selecionado, criar o objeto Consulta e acionar o envio de notificação.
+### O padrão Controlador foi aplicado por meio da classe ControleDeAgendamento, que atua como intermediária entre a interface de agendamento e as regras do caso de uso. Essa classe é responsável por coordenar todas as ações do processo de agendamento, incluindo solicitar as disponibilidades da agenda médica, confirmar o slot selecionado, criar o objeto Consulta e acionar o envio de notificação.
 Dessa forma, o ControleDeAgendamento centraliza a lógica de aplicação e evita que a interface assuma responsabilidades de domínio.
 
 ## Criador
 
-A responsabilidade de criação do objeto Consulta foi atribuída ao RepositórioConsulta, pois ele já possui as informações necessárias para persistir a instância, gerar o identificador e está fortemente relacionado ao ciclo de vida da consulta. O controle cria apenas a solicitação inicial, enquanto o repositório cria a consulta final ao salvá-la.
+### A responsabilidade de criação do objeto Consulta foi atribuída ao RepositórioConsulta, pois ele já possui as informações necessárias para persistir a instância, gerar o identificador e está fortemente relacionado ao ciclo de vida da consulta. O controle cria apenas a solicitação inicial, enquanto o repositório cria a consulta final ao salvá-la.
 
 ## Especialista na Informação
 
-A verificação de disponibilidade e o bloqueio do horário foram delegados ao AgendaMedico, que é o especialista em armazenar e manter os dados de horários disponíveis. Da mesma forma, a responsabilidade por salvar e recuperar a consulta foi atribuída ao RepositórioConsulta, especialista em persistência.
+### A verificação de disponibilidade e o bloqueio do horário foram delegados ao AgendaMedico, que é o especialista em armazenar e manter os dados de horários disponíveis. Da mesma forma, a responsabilidade por salvar e recuperar a consulta foi atribuída ao RepositórioConsulta, especialista em persistência.
 O envio da confirmação ao paciente é responsabilidade do ServicoNotificacao, que conhece o mecanismo adequado de envio.
 
 # Motivo de aplicação
