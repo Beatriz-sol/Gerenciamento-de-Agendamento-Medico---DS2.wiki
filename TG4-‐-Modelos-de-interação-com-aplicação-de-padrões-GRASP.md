@@ -13,8 +13,7 @@
 
 ## Especialista na Informação
 
-### A verificação de disponibilidade e o bloqueio do horário foram delegados ao AgendaMedico, que é o especialista em armazenar e manter os dados de horários disponíveis. Da mesma forma, a responsabilidade por salvar e recuperar a consulta foi atribuída ao RepositórioConsulta, especialista em persistência.
-O envio da confirmação ao paciente é responsabilidade do ServicoNotificacao, que conhece o mecanismo adequado de envio.
+### A verificação de disponibilidade e o bloqueio do horário foram delegados ao AgendaMedico, que é o especialista em armazenar e manter os dados de horários disponíveis. Da mesma forma, a responsabilidade por salvar e recuperar a consulta foi atribuída ao RepositórioConsulta, especialista em persistência. O envio da confirmação ao paciente é responsabilidade do ServicoNotificacao, que conhece o mecanismo adequado de envio.
 
 # Motivo de aplicação
 
