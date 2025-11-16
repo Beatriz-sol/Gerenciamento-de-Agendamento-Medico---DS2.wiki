@@ -17,9 +17,9 @@
 
 ### O design final do diagrama demonstra a aplicação eficiente destes princípios fundamentais:
 
-## Baixo Acoplamento (Low Coupling): As dependências entre os objetos são minimizadas. O ControleDeAgendamento atua como um intermediário, isolando a Interface de agendamento dos detalhes de como a Agenda do médico ou o Repositório consulta trabalham. Por exemplo, a Interface não está acoplada à forma como a Consulta é salva.
+### Baixo Acoplamento (Low Coupling): As dependências entre os objetos são minimizadas. O ControleDeAgendamento atua como um intermediário, isolando a Interface de agendamento dos detalhes de como a Agenda do médico ou o Repositório consulta trabalham. Por exemplo, a Interface não está acoplada à forma como a Consulta é salva.
 
-## Alta Coesão (High Cohesion): Cada objeto tem um foco estrito e bem definido. O Repositório consulta se concentra apenas em persistência, e a Agenda do médico apenas em horários. Essa alta coesão torna as classes mais fáceis de entender, manter, e reutilizar em outros casos de uso.
+### Alta Coesão (High Cohesion): Cada objeto tem um foco estrito e bem definido. O Repositório consulta se concentra apenas em persistência, e a Agenda do médico apenas em horários. Essa alta coesão torna as classes mais fáceis de entender, manter, e reutilizar em outros casos de uso.
 
 # Motivo de aplicação
 ## Controlador
