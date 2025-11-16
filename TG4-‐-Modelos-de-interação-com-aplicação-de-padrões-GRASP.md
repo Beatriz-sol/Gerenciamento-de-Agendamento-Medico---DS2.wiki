@@ -1,30 +1,33 @@
 # Diagrama de sequência de projeto, considerando o caso de uso principal do sistema
-<img width="975" height="777" alt="image" src="https://github.com/user-attachments/assets/04d15548-e5ba-49af-96b7-d06dd02cb47f" />
+<img width="856" height="499" alt="image" src="https://github.com/user-attachments/assets/7c5478e8-95da-433c-9c0f-ba97a899a276" />
 
 # Padrões GRASP - responsabilidades aos objetos
 
 ## Controlador
 
-### O padrão Controlador foi aplicado por meio da classe ControleDeAgendamento, que atua como intermediária entre a interface de agendamento e as regras do caso de uso. Essa classe é responsável por coordenar todas as ações do processo de agendamento, incluindo solicitar as disponibilidades da agenda médica, confirmar o slot selecionado, criar o objeto Consulta e acionar o envio de notificação. Dessa forma, o ControleDeAgendamento centraliza a lógica de aplicação e evita que a interface assuma responsabilidades de domínio.
+### O padrão Controlador foi aplicado por meio da classe ControleDeAgendamento, é o objeto responsável por receber e coordenar a requisição do caso de uso principal confirmaAgendamento() e delegar as tarefas para os objetos de domínio. Ele atua como fachada para os objetos internos do sistema.
+No diagrama controle de agendamento inicia o fluxo de obtenção de disponibilidade, recebe a confirmação final do paciente e, em seguida, coordena a sequência crítica: chama o bloqueiaHorario(), realiza o <<create>> da Consulta e chama o salvaConsulta().
 
 ## Criador
 
-### A responsabilidade de criação do objeto Consulta foi atribuída ao RepositórioConsulta, pois ele já possui as informações necessárias para persistir a instância, gerar o identificador e está fortemente relacionado ao ciclo de vida da consulta. O controle cria apenas a solicitação inicial, enquanto o repositório cria a consulta final ao salvá-la.
+### A responsabilidade de criação do objeto Consulta foi atribuída ao controle de agendamento, pois ele já possui as informações necessárias para persistir a instância, gerar o identificador e está fortemente relacionado ao ciclo de vida da consulta.A criação é realizada pela mensagem <<create>> Consulta enviada do ControleDeAgendamento para o novo objeto Consulta, realizado após o bloqueio bem-sucedido do horário.
 
 ## Especialista na Informação
 
-### A verificação de disponibilidade e o bloqueio do horário foram delegados ao AgendaMedico, que é o especialista em armazenar e manter os dados de horários disponíveis. Da mesma forma, a responsabilidade por salvar e recuperar a consulta foi atribuída ao RepositórioConsulta, especialista em persistência. O envio da confirmação ao paciente é responsabilidade do ServicoNotificacao, que conhece o mecanismo adequado de envio.
+### O padrão Especialista na Informação foi aplicado para garantir que cada responsabilidade fosse atribuída ao objeto que detém o conhecimento informação para executá-la, resultando em um design de Alta Coesão e Baixo Acoplamento. As responsabilidades foram distribuídas da seguinte forma: o objeto Agenda do Médico foi definido como o especialista em gerenciar horários, sendo o único responsável por consultaDisponibilidade() e bloqueiaHorario(), pois ele armazena e mantém os dados de agendamento. De forma complementar, o Repositório Consulta é o especialista em persistência de dados, sendo encarregado exclusivamente de salvaConsulta() e geraNumeroDaConsulta(), isolando a lógica de acesso ao banco de dados. Por fim, o Notificador é o especialista no mecanismo de comunicação, assumindo a responsabilidade de enviarConfirmacao(). Dessa forma, evitou-se que classes como o ControleDeAgendamento ou a Interface de agendamento tivessem que manipular dados de agendamento ou de persistência, mantendo-as focadas em sua função principal de coordenação e apresentação, respectivamente.
+
+O design final do diagrama demonstra a aplicação eficiente destes princípios fundamentais:
+
+##Baixo Acoplamento (Low Coupling): As dependências entre os objetos são minimizadas. O ControleDeAgendamento atua como um intermediário, isolando a Interface de agendamento dos detalhes de como a Agenda do médico ou o Repositório consulta trabalham. Por exemplo, a Interface não está acoplada à forma como a Consulta é salva.
+
+##Alta Coesão (High Cohesion): Cada objeto tem um foco estrito e bem definido. O Repositório consulta se concentra apenas em persistência, e a Agenda do médico apenas em horários. Essa alta coesão torna as classes mais fáceis de entender, manter, e reutilizar em outros casos de uso.
 
 # Motivo de aplicação
+###Controlador
+Motivo da aplicação: Centraliza a lógica de negócio do caso de uso, garantindo que a Interface de agendamento permaneça simples (Baixo Acoplamento). Ele isola as regras do domínio, facilitando a manutenção e a rastreabilidade do fluxo.
 
-## Controlador
+###Criador
+Motivo da aplicação: O padrão Criador recomenda que a responsabilidade seja atribuída a uma classe que use ou agregue o objeto (o Controlador). Isso reduz o acoplamento, impedindo que classes de persistência (como o Repositório) fiquem acopladas à lógica de construção do objeto de domínio.
 
-### Motivo da aplicação: centraliza a lógica de negócio, evita que a interface execute regras do domínio e facilita a manutenção, pois o fluxo do caso de uso fica concentrado em um único ponto.
-
-## Criador
-
-### Motivo da aplicação: o padrão Criador recomenda que a criação seja feita por uma classe que usa ou armazena o objeto, reduzindo dependências e garantindo maior coesão no processo de persistência.
-
-## Especialista na Informação
-
-### Motivo da aplicação: garante que cada responsabilidade seja atribuída ao objeto que realmente possui as informações necessárias, resultando em menor acoplamento e maior precisão no fluxo de dados.
+###Especialista na Informação
+Motivo da aplicação: O principal objetivo é alcançar um design de alta qualidade: atribui a responsabilidade ao objeto que detém o conhecimento (dados), resultando em Alta Coesão (objetos focados) e Baixo Acoplamento (dependências minimizadas).
