@@ -5,8 +5,7 @@
 
 ## Controlador
 
-### O padrão Controlador foi aplicado por meio da classe ControleDeAgendamento, é o objeto responsável por receber e coordenar a requisição do caso de uso principal confirmaAgendamento() e delegar as tarefas para os objetos de domínio. Ele atua como fachada para os objetos internos do sistema.
-No diagrama controle de agendamento inicia o fluxo de obtenção de disponibilidade, recebe a confirmação final do paciente e, em seguida, coordena a sequência crítica: chama o bloqueiaHorario(), realiza o <<create>> da Consulta e chama o salvaConsulta().
+### O padrão Controlador foi aplicado por meio da classe ControleDeAgendamento, é o objeto responsável por receber e coordenar a requisição do caso de uso principal confirmaAgendamento() e delegar as tarefas para os objetos de domínio. Ele atua como fachada para os objetos internos do sistema.No diagrama controle de agendamento inicia o fluxo de obtenção de disponibilidade, recebe a confirmação final do paciente e, em seguida, coordena a sequência crítica: chama o bloqueiaHorario(), realiza o <<create>> da Consulta e chama o salvaConsulta().
 
 ## Criador
 
