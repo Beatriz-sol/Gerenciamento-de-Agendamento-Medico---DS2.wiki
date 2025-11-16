@@ -23,11 +23,11 @@ No diagrama controle de agendamento inicia o fluxo de obtenção de disponibilid
 ##Alta Coesão (High Cohesion): Cada objeto tem um foco estrito e bem definido. O Repositório consulta se concentra apenas em persistência, e a Agenda do médico apenas em horários. Essa alta coesão torna as classes mais fáceis de entender, manter, e reutilizar em outros casos de uso.
 
 # Motivo de aplicação
-###Controlador
+## Controlador
 ### Motivo da aplicação: Centraliza a lógica de negócio do caso de uso, garantindo que a Interface de agendamento permaneça simples (Baixo Acoplamento). Ele isola as regras do domínio, facilitando a manutenção e a rastreabilidade do fluxo.
 
-###Criador
+## Criador
 ### Motivo da aplicação: O padrão Criador recomenda que a responsabilidade seja atribuída a uma classe que use ou agregue o objeto (o Controlador). Isso reduz o acoplamento, impedindo que classes de persistência (como o Repositório) fiquem acopladas à lógica de construção do objeto de domínio.
 
-###Especialista na Informação
+## Especialista na Informação
 ### Motivo da aplicação: O principal objetivo é alcançar um design de alta qualidade: atribui a responsabilidade ao objeto que detém o conhecimento (dados), resultando em Alta Coesão (objetos focados) e Baixo Acoplamento (dependências minimizadas).
